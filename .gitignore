@@ -1,0 +1,84 @@
+# ============================================
+# Image Processing Project — .gitignore
+# ============================================
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# === Virtual Environment ===
+venv/
+env/
+.venv/
+ENV/
+
+# === Data (large files — not tracked) ===
+data/raw/*
+data/processed/*
+data/augmented/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/augmented/.gitkeep
+
+# === Model Checkpoints ===
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+checkpoints/
+saved_models/
+
+# === Results (keep structure, ignore large outputs) ===
+results/figures/*.png
+results/figures/*.jpg
+results/metrics/*.csv
+results/metrics/*.json
+!results/figures/.gitkeep
+!results/metrics/.gitkeep
+!results/comparisons/.gitkeep
+
+# === Experiment Tracking ===
+wandb/
+runs/
+mlruns/
+*.tfevents*
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# === Logs ===
+*.log
+logs/
+
+# === Secrets ===
+.env
+*.key
+*.pem
+
+# === Misc ===
+*.zip
+*.tar.gz
+*.rar

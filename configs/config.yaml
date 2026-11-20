@@ -1,0 +1,110 @@
+# ============================================
+# Main Experiment Configuration
+# Image Processing Project — ELE 261 | NINU
+# ============================================
+
+project:
+  name: "Image-Processing-Project"
+  description: "Advanced Image Processing Research Project"
+  version: "0.1.0"
+
+# --- Paths ---
+paths:
+  data_dir: "data/"
+  raw_data: "data/raw/"
+  processed_data: "data/processed/"
+  augmented_data: "data/augmented/"
+  results_dir: "results/"
+  checkpoints_dir: "checkpoints/"
+  logs_dir: "logs/"
+
+# --- Data Configuration ---
+data:
+  image_size: [256, 256]        # Resize target [H, W]
+  num_classes: 2                 # Update based on dataset
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  batch_size: 16
+  num_workers: 4
+  pin_memory: true
+
+# --- Preprocessing ---
+preprocessing:
+  normalize: true
+  mean: [0.485, 0.456, 0.406]   # ImageNet defaults
+  std: [0.229, 0.224, 0.225]
+  clahe:
+    enabled: false
+    clip_limit: 2.0
+    tile_grid_size: [8, 8]
+
+# --- Augmentation ---
+augmentation:
+  enabled: true
+  horizontal_flip: 0.5
+  vertical_flip: 0.3
+  random_rotation: 15           # degrees
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.1
+  random_crop: true
+  gaussian_noise: 0.01
+
+# --- Model Configuration ---
+model:
+  # Baseline
+  baseline:
+    name: "resnet50"
+    pretrained: true
+    freeze_backbone: false
+
+  # Proposed Model
+  proposed:
+    name: "custom_model"         # Update with your architecture
+    pretrained: true
+    backbone: "efficientnet_b4"
+
+# --- Training ---
+training:
+  epochs: 100
+  optimizer: "adamw"
+  learning_rate: 0.001
+  weight_decay: 0.01
+  scheduler: "cosine"
+  warmup_epochs: 5
+  early_stopping:
+    enabled: true
+    patience: 10
+    min_delta: 0.001
+  mixed_precision: true          # AMP for faster training
+  gradient_clip: 1.0
+
+# --- Evaluation ---
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - iou
+    - dice_score
+    - psnr
+    - ssim
+  save_predictions: true
+  save_visualizations: true
+
+# --- Logging ---
+logging:
+  level: "INFO"
+  tensorboard: true
+  wandb: false                   # Set to true if using W&B
+  wandb_project: "image-processing-ele261"
+
+# --- Hardware ---
+hardware:
+  device: "auto"                 # auto, cuda, cpu
+  seed: 42                       # Reproducibility
+  deterministic: true
