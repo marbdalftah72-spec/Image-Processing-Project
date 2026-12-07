@@ -7,10 +7,10 @@
   <img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
 </p>
 
-<h1 align="center">🔬 [Project Title — TBD]</h1>
+<h1 align="center">🔬 Image Processing Pipeline — ELE 261 scaffold</h1>
 
 <p align="center">
-  <b>An Advanced Image Processing Research Project with Publication-Grade Methodology</b>
+  <b>A modular PyTorch image-processing pipeline: preprocessing, baselines, a proposed model, evaluation</b>
 </p>
 
 <p align="center">
@@ -18,6 +18,14 @@
 </p>
 
 ---
+
+> **Status: scaffold, not a finished study.** The pipeline modules in `src/` are written
+> (837 lines: preprocessing, models, metrics, training loop, seeding), but the six notebooks
+> are empty templates, no dataset has been selected and **no experiment has been run** - so
+> this README makes no accuracy or comparison claims. The finished ELE 261 work, with real
+> numbers and a live demo, is in
+> [ele261-workbench](https://github.com/marbdalftah72-spec/ele261-workbench) and
+> [CNN](https://github.com/marbdalftah72-spec/CNN).
 
 ## 📋 Table of Contents
 
