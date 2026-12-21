@@ -126,3 +126,14 @@ jupyter notebook notebooks/
 MIT — see [LICENSE](LICENSE). Submitted as part of ELE 261 at NINU; all work original and cited.
 
 <p align="center"><b>Faculty of Engineering — New Ismailia National University (NINU)</b><br/><i>AIEP — Third Year — 2026/2027</i></p>
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Image Processing Pipeline cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Image%20Processing%20Pipeline&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Image Processing Pipeline repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=Image-Processing-Project&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
